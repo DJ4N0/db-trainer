@@ -1,7 +1,6 @@
 <?php
 session_start();
-require_once 'config/database.php';
-require_once 'modules/auth/Auth.php';
+require_once 'config/autoload.php';
 
 $auth = new Auth();
 

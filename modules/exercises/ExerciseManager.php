@@ -1,7 +1,7 @@
 <?php
-require_once '../../config/database.php';
+require_once __DIR__ . '/../../config/database.php';
 
-class ExerciseManager {
+class ExerciseManager  {
     private $conn;
     private $table_exercises = "exercises";
     private $table_exercise_types = "exercise_types";

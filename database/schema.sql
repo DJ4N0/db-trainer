@@ -111,3 +111,4 @@ INSERT INTO modules (course_id, day_number, title, description) VALUES
 (1, 8, 'Transazioni', 'ACID e controllo concorrenza'),
 (1, 9, 'Tecnologie Avanzate', 'XML, ODBC/JDBC, OODB'),
 (1, 10, 'Progetto Finale', 'Applicazione completa dei concetti appresi');
+
