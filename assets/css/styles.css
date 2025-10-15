@@ -1,0 +1,137 @@
+        /* Stili specifici per il database trainer */
+        .timeline {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background-color: #dee2e6;
+            z-index: 1;
+        }
+
+        .timeline-item {
+            position: relative;
+            z-index: 2;
+            flex: 1;
+            text-align: center;
+        }
+
+        .timeline-content {
+            padding: 10px;
+            border-radius: 8px;
+            margin: 0 5px;
+        }
+
+        .timeline-item.active .timeline-content {
+            box-shadow: 0 0 0 2px #0d6efd;
+        }
+
+        .sql-code {
+            background-color: #1e1e1e;
+            color: #f8f8f2;
+            font-family: "Consolas", monospace;
+            border-radius: 8px;
+            padding: 1rem;
+            overflow-x: auto;
+        }
+
+        .entity-relationship {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px 0;
+        }
+
+        .database-concept {
+            border-left: 4px solid #0d6efd;
+            padding-left: 15px;
+            margin: 15px 0;
+        }
+
+        @media (max-width: 768px) {
+            .timeline {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .timeline::before {
+                top: 0;
+                bottom: 0;
+                left: 20px;
+                right: auto;
+                width: 2px;
+                height: 100%;
+            }
+            
+            .timeline-item {
+                margin-bottom: 20px;
+                text-align: left;
+                width: 100%;
+            }
+            
+            .timeline-content {
+                margin-left: 50px;
+            }
+        }
+
+        .min-vh-100 {
+    min-height: 100vh;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.card-header {
+    border-radius: 15px 15px 0 0 !important;
+}
+
+.btn {
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.form-control {
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+.alert {
+    border-radius: 10px;
+    border: none;
+}
+
+/* Animazioni */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .card:hover {
+        transform: none;
+    }
+}
